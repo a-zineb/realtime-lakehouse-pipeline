@@ -1,0 +1,22 @@
+# Generated data (regenerable with scripts/producer.py)
+data/*.jsonl
+
+# Secrets / local env
+.env
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Spark local artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+
+# Trash folder (never commit)
+_trash/
+
+# Job outputs (created by the scripts)
+logs/

@@ -1,0 +1,7 @@
+# Files run inside Linux containers: always keep LF line endings
+* text=auto eol=lf
+
+# Binary files: never touch
+*.png binary
+*.jpg binary
+*.pdf binary

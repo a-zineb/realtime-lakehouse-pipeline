@@ -1,0 +1,200 @@
+{"restaurant_id": "R-001", "name": "Chez Atlas Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.597255, "longitude": -7.615311}
+{"restaurant_id": "R-002", "name": "Le Petit Medina Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.59077, "longitude": -7.550582}
+{"restaurant_id": "R-003", "name": "Snack Riad Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.526278, "longitude": -7.63043}
+{"restaurant_id": "R-004", "name": "Snack Zellige Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.525754, "longitude": -7.619916}
+{"restaurant_id": "R-005", "name": "Le Petit Marina Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.565052, "longitude": -7.594879}
+{"restaurant_id": "R-006", "name": "Bab Atlas Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.598981, "longitude": -7.623834}
+{"restaurant_id": "R-007", "name": "Dar Andalous Marocain", "city": "Casablanca", "category": "marocain", "latitude": 33.538648, "longitude": -7.544079}
+{"restaurant_id": "R-008", "name": "Chez Medina Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.561093, "longitude": -7.603902}
+{"restaurant_id": "R-009", "name": "Snack Andalous Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.603813, "longitude": -7.566827}
+{"restaurant_id": "R-010", "name": "Chez Riad Burger", "city": "Casablanca", "category": "burger", "latitude": 33.53098, "longitude": -7.610482}
+{"restaurant_id": "R-011", "name": "Snack Sahara Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.580835, "longitude": -7.569343}
+{"restaurant_id": "R-012", "name": "Le Petit Corniche Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.600407, "longitude": -7.541278}
+{"restaurant_id": "R-013", "name": "Le Medina Healthy", "city": "Casablanca", "category": "healthy", "latitude": 33.561113, "longitude": -7.594459}
+{"restaurant_id": "R-014", "name": "Dar Oasis Healthy", "city": "Casablanca", "category": "healthy", "latitude": 33.560118, "longitude": -7.618849}
+{"restaurant_id": "R-015", "name": "Le Petit Medina Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.584013, "longitude": -7.622686}
+{"restaurant_id": "R-016", "name": "Le Oasis Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.569326, "longitude": -7.612805}
+{"restaurant_id": "R-017", "name": "Le Petit Marina Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.545062, "longitude": -7.607372}
+{"restaurant_id": "R-018", "name": "Bab Atlas Healthy", "city": "Casablanca", "category": "healthy", "latitude": 33.546005, "longitude": -7.63659}
+{"restaurant_id": "R-019", "name": "La Maison du Andalous Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.529719, "longitude": -7.548486}
+{"restaurant_id": "R-020", "name": "Le Petit Sahara Burger", "city": "Casablanca", "category": "burger", "latitude": 33.544363, "longitude": -7.589877}
+{"restaurant_id": "R-021", "name": "La Maison du Oasis Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.549588, "longitude": -7.615137}
+{"restaurant_id": "R-022", "name": "Snack Andalous Burger", "city": "Casablanca", "category": "burger", "latitude": 33.597801, "longitude": -7.596957}
+{"restaurant_id": "R-023", "name": "La Maison du Sahara Burger", "city": "Casablanca", "category": "burger", "latitude": 33.545032, "longitude": -7.540046}
+{"restaurant_id": "R-024", "name": "La Maison du Medina Burger", "city": "Casablanca", "category": "burger", "latitude": 33.598678, "longitude": -7.55369}
+{"restaurant_id": "R-025", "name": "Le Petit Oasis Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.602308, "longitude": -7.597584}
+{"restaurant_id": "R-026", "name": "La Maison du Riad Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.582689, "longitude": -7.592995}
+{"restaurant_id": "R-027", "name": "Snack Atlas Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.591128, "longitude": -7.628345}
+{"restaurant_id": "R-028", "name": "Bab Andalous Burger", "city": "Casablanca", "category": "burger", "latitude": 33.59996, "longitude": -7.605782}
+{"restaurant_id": "R-029", "name": "La Maison du Oasis Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.568472, "longitude": -7.544418}
+{"restaurant_id": "R-030", "name": "Dar Marina Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.599296, "longitude": -7.589032}
+{"restaurant_id": "R-031", "name": "Bab Andalous Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.607267, "longitude": -7.589034}
+{"restaurant_id": "R-032", "name": "Le Sahara Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.599351, "longitude": -7.585862}
+{"restaurant_id": "R-033", "name": "Snack Atlas Healthy", "city": "Casablanca", "category": "healthy", "latitude": 33.582994, "longitude": -7.590939}
+{"restaurant_id": "R-034", "name": "Dar Andalous Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.547045, "longitude": -7.615713}
+{"restaurant_id": "R-035", "name": "Chez Medina Burger", "city": "Casablanca", "category": "burger", "latitude": 33.596291, "longitude": -7.558198}
+{"restaurant_id": "R-036", "name": "Snack Oasis Healthy", "city": "Casablanca", "category": "healthy", "latitude": 33.535939, "longitude": -7.592272}
+{"restaurant_id": "R-037", "name": "Le Andalous Burger", "city": "Casablanca", "category": "burger", "latitude": 33.575867, "longitude": -7.579141}
+{"restaurant_id": "R-038", "name": "Snack Corniche Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.594395, "longitude": -7.599901}
+{"restaurant_id": "R-039", "name": "Le Petit Sahara Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.56691, "longitude": -7.588042}
+{"restaurant_id": "R-040", "name": "Le Corniche Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.529503, "longitude": -7.637697}
+{"restaurant_id": "R-041", "name": "Le Zellige Burger", "city": "Casablanca", "category": "burger", "latitude": 33.545122, "longitude": -7.632701}
+{"restaurant_id": "R-042", "name": "Chez Corniche Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.52984, "longitude": -7.636659}
+{"restaurant_id": "R-043", "name": "Chez Marina Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.5469, "longitude": -7.572902}
+{"restaurant_id": "R-044", "name": "Snack Oasis Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.595435, "longitude": -7.551562}
+{"restaurant_id": "R-045", "name": "La Maison du Corniche Burger", "city": "Casablanca", "category": "burger", "latitude": 33.601562, "longitude": -7.55905}
+{"restaurant_id": "R-046", "name": "Chez Medina Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.588998, "longitude": -7.60437}
+{"restaurant_id": "R-047", "name": "La Maison du Atlas Marocain", "city": "Casablanca", "category": "marocain", "latitude": 33.590436, "longitude": -7.541383}
+{"restaurant_id": "R-048", "name": "Chez Riad Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.595921, "longitude": -7.559741}
+{"restaurant_id": "R-049", "name": "Le Corniche Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.542121, "longitude": -7.594939}
+{"restaurant_id": "R-050", "name": "Le Andalous Marocain", "city": "Casablanca", "category": "marocain", "latitude": 33.569363, "longitude": -7.552351}
+{"restaurant_id": "R-051", "name": "La Maison du Marina Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.532891, "longitude": -7.574586}
+{"restaurant_id": "R-052", "name": "Bab Atlas Burger", "city": "Casablanca", "category": "burger", "latitude": 33.62, "longitude": -7.547163}
+{"restaurant_id": "R-053", "name": "Le Oasis Healthy", "city": "Casablanca", "category": "healthy", "latitude": 33.563741, "longitude": -7.591664}
+{"restaurant_id": "R-054", "name": "La Maison du Atlas Healthy", "city": "Casablanca", "category": "healthy", "latitude": 33.539564, "longitude": -7.639584}
+{"restaurant_id": "R-055", "name": "Dar Kasbah Marocain", "city": "Casablanca", "category": "marocain", "latitude": 33.551625, "longitude": -7.570141}
+{"restaurant_id": "R-056", "name": "Bab Marina Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.589287, "longitude": -7.591133}
+{"restaurant_id": "R-057", "name": "Dar Corniche Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.619971, "longitude": -7.581882}
+{"restaurant_id": "R-058", "name": "Chez Sahara Burger", "city": "Casablanca", "category": "burger", "latitude": 33.528817, "longitude": -7.581382}
+{"restaurant_id": "R-059", "name": "Bab Marina Burger", "city": "Casablanca", "category": "burger", "latitude": 33.538843, "longitude": -7.543722}
+{"restaurant_id": "R-060", "name": "Bab Oasis Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.529952, "longitude": -7.633004}
+{"restaurant_id": "R-061", "name": "Le Riad Healthy", "city": "Casablanca", "category": "healthy", "latitude": 33.535089, "longitude": -7.550771}
+{"restaurant_id": "R-062", "name": "Snack Zellige Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.527074, "longitude": -7.631602}
+{"restaurant_id": "R-063", "name": "Snack Zellige Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.575378, "longitude": -7.546329}
+{"restaurant_id": "R-064", "name": "Le Petit Sahara Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.546969, "longitude": -7.600221}
+{"restaurant_id": "R-065", "name": "Le Petit Andalous Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.568822, "longitude": -7.546898}
+{"restaurant_id": "R-066", "name": "Chez Kasbah Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.585216, "longitude": -7.583501}
+{"restaurant_id": "R-067", "name": "Chez Marina Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.544415, "longitude": -7.61328}
+{"restaurant_id": "R-068", "name": "Chez Corniche Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.560053, "longitude": -7.624025}
+{"restaurant_id": "R-069", "name": "Snack Andalous Healthy", "city": "Casablanca", "category": "healthy", "latitude": 33.584268, "longitude": -7.541077}
+{"restaurant_id": "R-070", "name": "Snack Atlas Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.589886, "longitude": -7.58434}
+{"restaurant_id": "R-071", "name": "Chez Oasis Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.549547, "longitude": -7.550829}
+{"restaurant_id": "R-072", "name": "Snack Oasis Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.550335, "longitude": -7.579317}
+{"restaurant_id": "R-073", "name": "Dar Corniche Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.59185, "longitude": -7.554509}
+{"restaurant_id": "R-074", "name": "La Maison du Andalous Burger", "city": "Casablanca", "category": "burger", "latitude": 33.613634, "longitude": -7.55519}
+{"restaurant_id": "R-075", "name": "Le Petit Riad Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.606035, "longitude": -7.635391}
+{"restaurant_id": "R-076", "name": "Bab Oasis Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.586811, "longitude": -7.613604}
+{"restaurant_id": "R-077", "name": "La Maison du Marina Poulet", "city": "Casablanca", "category": "poulet", "latitude": 33.593667, "longitude": -7.583709}
+{"restaurant_id": "R-078", "name": "Chez Oasis Pizza", "city": "Casablanca", "category": "pizza", "latitude": 33.577659, "longitude": -7.55634}
+{"restaurant_id": "R-079", "name": "Snack Oasis Burger", "city": "Casablanca", "category": "burger", "latitude": 33.566079, "longitude": -7.635617}
+{"restaurant_id": "R-080", "name": "Bab Atlas Sushi", "city": "Casablanca", "category": "sushi", "latitude": 33.612992, "longitude": -7.618792}
+{"restaurant_id": "R-081", "name": "Le Petit Medina Tacos", "city": "Rabat", "category": "tacos", "latitude": 34.006268, "longitude": -6.835612}
+{"restaurant_id": "R-082", "name": "La Maison du Zellige Healthy", "city": "Rabat", "category": "healthy", "latitude": 34.045848, "longitude": -6.799024}
+{"restaurant_id": "R-083", "name": "Bab Oasis Tacos", "city": "Rabat", "category": "tacos", "latitude": 34.068521, "longitude": -6.810523}
+{"restaurant_id": "R-084", "name": "Chez Oasis Marocain", "city": "Rabat", "category": "marocain", "latitude": 34.044556, "longitude": -6.858381}
+{"restaurant_id": "R-085", "name": "Bab Corniche Marocain", "city": "Rabat", "category": "marocain", "latitude": 33.997581, "longitude": -6.812863}
+{"restaurant_id": "R-086", "name": "La Maison du Atlas Pizza", "city": "Rabat", "category": "pizza", "latitude": 34.056759, "longitude": -6.869357}
+{"restaurant_id": "R-087", "name": "La Maison du Sahara Healthy", "city": "Rabat", "category": "healthy", "latitude": 34.001419, "longitude": -6.812065}
+{"restaurant_id": "R-088", "name": "Le Atlas Tacos", "city": "Rabat", "category": "tacos", "latitude": 34.036903, "longitude": -6.851753}
+{"restaurant_id": "R-089", "name": "Bab Medina Sushi", "city": "Rabat", "category": "sushi", "latitude": 34.067589, "longitude": -6.863688}
+{"restaurant_id": "R-090", "name": "Snack Riad Poulet", "city": "Rabat", "category": "poulet", "latitude": 34.038852, "longitude": -6.807234}
+{"restaurant_id": "R-091", "name": "Chez Medina Sushi", "city": "Rabat", "category": "sushi", "latitude": 34.058604, "longitude": -6.865478}
+{"restaurant_id": "R-092", "name": "Dar Atlas Burger", "city": "Rabat", "category": "burger", "latitude": 33.98174, "longitude": -6.848144}
+{"restaurant_id": "R-093", "name": "Bab Sahara Poulet", "city": "Rabat", "category": "poulet", "latitude": 34.014539, "longitude": -6.793176}
+{"restaurant_id": "R-094", "name": "La Maison du Zellige Pizza", "city": "Rabat", "category": "pizza", "latitude": 33.989908, "longitude": -6.887161}
+{"restaurant_id": "R-095", "name": "Chez Marina Marocain", "city": "Rabat", "category": "marocain", "latitude": 34.063458, "longitude": -6.837755}
+{"restaurant_id": "R-096", "name": "Le Petit Corniche Poulet", "city": "Rabat", "category": "poulet", "latitude": 34.007322, "longitude": -6.884603}
+{"restaurant_id": "R-097", "name": "Dar Zellige Poulet", "city": "Rabat", "category": "poulet", "latitude": 34.002292, "longitude": -6.806798}
+{"restaurant_id": "R-098", "name": "Dar Marina Poulet", "city": "Rabat", "category": "poulet", "latitude": 34.001828, "longitude": -6.850761}
+{"restaurant_id": "R-099", "name": "Le Petit Andalous Marocain", "city": "Rabat", "category": "marocain", "latitude": 34.026341, "longitude": -6.872416}
+{"restaurant_id": "R-100", "name": "La Maison du Oasis Poulet", "city": "Rabat", "category": "poulet", "latitude": 34.032451, "longitude": -6.861505}
+{"restaurant_id": "R-101", "name": "Bab Atlas Burger", "city": "Rabat", "category": "burger", "latitude": 34.001287, "longitude": -6.870582}
+{"restaurant_id": "R-102", "name": "Snack Zellige Healthy", "city": "Rabat", "category": "healthy", "latitude": 34.036371, "longitude": -6.845101}
+{"restaurant_id": "R-103", "name": "Le Petit Corniche Marocain", "city": "Rabat", "category": "marocain", "latitude": 34.022017, "longitude": -6.812226}
+{"restaurant_id": "R-104", "name": "Le Petit Oasis Healthy", "city": "Rabat", "category": "healthy", "latitude": 34.036785, "longitude": -6.863221}
+{"restaurant_id": "R-105", "name": "Le Petit Zellige Poulet", "city": "Rabat", "category": "poulet", "latitude": 34.004419, "longitude": -6.809758}
+{"restaurant_id": "R-106", "name": "Le Andalous Healthy", "city": "Rabat", "category": "healthy", "latitude": 33.993364, "longitude": -6.871687}
+{"restaurant_id": "R-107", "name": "Chez Corniche Pizza", "city": "Rabat", "category": "pizza", "latitude": 34.069294, "longitude": -6.830473}
+{"restaurant_id": "R-108", "name": "Chez Kasbah Healthy", "city": "Rabat", "category": "healthy", "latitude": 34.012344, "longitude": -6.828623}
+{"restaurant_id": "R-109", "name": "Le Petit Riad Tacos", "city": "Rabat", "category": "tacos", "latitude": 34.020338, "longitude": -6.867202}
+{"restaurant_id": "R-110", "name": "Le Petit Atlas Poulet", "city": "Rabat", "category": "poulet", "latitude": 34.060166, "longitude": -6.805556}
+{"restaurant_id": "R-111", "name": "Bab Riad Pizza", "city": "Rabat", "category": "pizza", "latitude": 33.992784, "longitude": -6.811189}
+{"restaurant_id": "R-112", "name": "Snack Kasbah Poulet", "city": "Rabat", "category": "poulet", "latitude": 33.975922, "longitude": -6.86668}
+{"restaurant_id": "R-113", "name": "Chez Kasbah Healthy", "city": "Rabat", "category": "healthy", "latitude": 33.984234, "longitude": -6.845136}
+{"restaurant_id": "R-114", "name": "Snack Zellige Burger", "city": "Rabat", "category": "burger", "latitude": 34.00263, "longitude": -6.816075}
+{"restaurant_id": "R-115", "name": "Snack Marina Marocain", "city": "Rabat", "category": "marocain", "latitude": 34.013574, "longitude": -6.800915}
+{"restaurant_id": "R-116", "name": "Le Kasbah Marocain", "city": "Rabat", "category": "marocain", "latitude": 34.015907, "longitude": -6.816422}
+{"restaurant_id": "R-117", "name": "Le Petit Andalous Healthy", "city": "Rabat", "category": "healthy", "latitude": 34.047481, "longitude": -6.83947}
+{"restaurant_id": "R-118", "name": "Le Andalous Poulet", "city": "Rabat", "category": "poulet", "latitude": 34.014887, "longitude": -6.820246}
+{"restaurant_id": "R-119", "name": "Dar Sahara Tacos", "city": "Rabat", "category": "tacos", "latitude": 34.002871, "longitude": -6.837585}
+{"restaurant_id": "R-120", "name": "Le Corniche Tacos", "city": "Rabat", "category": "tacos", "latitude": 34.009204, "longitude": -6.876319}
+{"restaurant_id": "R-121", "name": "Chez Riad Tacos", "city": "Rabat", "category": "tacos", "latitude": 34.01166, "longitude": -6.837339}
+{"restaurant_id": "R-122", "name": "Chez Corniche Marocain", "city": "Rabat", "category": "marocain", "latitude": 34.054189, "longitude": -6.852652}
+{"restaurant_id": "R-123", "name": "Snack Atlas Healthy", "city": "Rabat", "category": "healthy", "latitude": 34.056573, "longitude": -6.815041}
+{"restaurant_id": "R-124", "name": "La Maison du Atlas Marocain", "city": "Rabat", "category": "marocain", "latitude": 34.065174, "longitude": -6.861739}
+{"restaurant_id": "R-125", "name": "Bab Riad Marocain", "city": "Rabat", "category": "marocain", "latitude": 34.024722, "longitude": -6.818137}
+{"restaurant_id": "R-126", "name": "Snack Corniche Healthy", "city": "Marrakech", "category": "healthy", "latitude": 31.628323, "longitude": -8.003806}
+{"restaurant_id": "R-127", "name": "Chez Riad Marocain", "city": "Marrakech", "category": "marocain", "latitude": 31.613113, "longitude": -7.963186}
+{"restaurant_id": "R-128", "name": "Le Petit Oasis Marocain", "city": "Marrakech", "category": "marocain", "latitude": 31.663551, "longitude": -7.939146}
+{"restaurant_id": "R-129", "name": "Snack Atlas Burger", "city": "Marrakech", "category": "burger", "latitude": 31.670193, "longitude": -7.971911}
+{"restaurant_id": "R-130", "name": "Chez Medina Poulet", "city": "Marrakech", "category": "poulet", "latitude": 31.643775, "longitude": -8.01753}
+{"restaurant_id": "R-131", "name": "Le Atlas Marocain", "city": "Marrakech", "category": "marocain", "latitude": 31.605516, "longitude": -7.998365}
+{"restaurant_id": "R-132", "name": "Dar Sahara Marocain", "city": "Marrakech", "category": "marocain", "latitude": 31.655623, "longitude": -7.993187}
+{"restaurant_id": "R-133", "name": "Bab Riad Healthy", "city": "Marrakech", "category": "healthy", "latitude": 31.604727, "longitude": -8.022909}
+{"restaurant_id": "R-134", "name": "Le Petit Marina Pizza", "city": "Marrakech", "category": "pizza", "latitude": 31.584709, "longitude": -7.935908}
+{"restaurant_id": "R-135", "name": "Le Petit Medina Tacos", "city": "Marrakech", "category": "tacos", "latitude": 31.657623, "longitude": -7.965925}
+{"restaurant_id": "R-136", "name": "Chez Corniche Healthy", "city": "Marrakech", "category": "healthy", "latitude": 31.599436, "longitude": -8.029062}
+{"restaurant_id": "R-137", "name": "Le Oasis Tacos", "city": "Marrakech", "category": "tacos", "latitude": 31.626856, "longitude": -8.019661}
+{"restaurant_id": "R-138", "name": "La Maison du Andalous Tacos", "city": "Marrakech", "category": "tacos", "latitude": 31.65619, "longitude": -8.014321}
+{"restaurant_id": "R-139", "name": "Le Petit Medina Burger", "city": "Marrakech", "category": "burger", "latitude": 31.657279, "longitude": -8.014723}
+{"restaurant_id": "R-140", "name": "Chez Zellige Sushi", "city": "Marrakech", "category": "sushi", "latitude": 31.582068, "longitude": -7.999904}
+{"restaurant_id": "R-141", "name": "La Maison du Riad Poulet", "city": "Marrakech", "category": "poulet", "latitude": 31.673647, "longitude": -8.011267}
+{"restaurant_id": "R-142", "name": "Le Petit Corniche Burger", "city": "Marrakech", "category": "burger", "latitude": 31.58969, "longitude": -7.953852}
+{"restaurant_id": "R-143", "name": "Le Petit Zellige Healthy", "city": "Marrakech", "category": "healthy", "latitude": 31.660053, "longitude": -7.951477}
+{"restaurant_id": "R-144", "name": "Bab Atlas Burger", "city": "Marrakech", "category": "burger", "latitude": 31.61422, "longitude": -7.988262}
+{"restaurant_id": "R-145", "name": "Chez Marina Sushi", "city": "Marrakech", "category": "sushi", "latitude": 31.644254, "longitude": -8.029835}
+{"restaurant_id": "R-146", "name": "Bab Kasbah Marocain", "city": "Marrakech", "category": "marocain", "latitude": 31.590054, "longitude": -7.935021}
+{"restaurant_id": "R-147", "name": "Bab Kasbah Poulet", "city": "Marrakech", "category": "poulet", "latitude": 31.650231, "longitude": -7.987551}
+{"restaurant_id": "R-148", "name": "Snack Andalous Poulet", "city": "Marrakech", "category": "poulet", "latitude": 31.641091, "longitude": -7.939138}
+{"restaurant_id": "R-149", "name": "La Maison du Kasbah Healthy", "city": "Marrakech", "category": "healthy", "latitude": 31.623057, "longitude": -7.957997}
+{"restaurant_id": "R-150", "name": "Dar Corniche Sushi", "city": "Marrakech", "category": "sushi", "latitude": 31.662573, "longitude": -8.022434}
+{"restaurant_id": "R-151", "name": "Le Kasbah Marocain", "city": "Marrakech", "category": "marocain", "latitude": 31.636485, "longitude": -7.964281}
+{"restaurant_id": "R-152", "name": "Chez Kasbah Sushi", "city": "Marrakech", "category": "sushi", "latitude": 31.664595, "longitude": -8.012916}
+{"restaurant_id": "R-153", "name": "Dar Andalous Tacos", "city": "Marrakech", "category": "tacos", "latitude": 31.613534, "longitude": -7.943068}
+{"restaurant_id": "R-154", "name": "Dar Marina Poulet", "city": "Marrakech", "category": "poulet", "latitude": 31.580515, "longitude": -7.936294}
+{"restaurant_id": "R-155", "name": "Le Riad Pizza", "city": "Marrakech", "category": "pizza", "latitude": 31.628358, "longitude": -7.955284}
+{"restaurant_id": "R-156", "name": "La Maison du Kasbah Poulet", "city": "Marrakech", "category": "poulet", "latitude": 31.624317, "longitude": -8.029376}
+{"restaurant_id": "R-157", "name": "Le Riad Sushi", "city": "Marrakech", "category": "sushi", "latitude": 31.648679, "longitude": -8.000479}
+{"restaurant_id": "R-158", "name": "Dar Kasbah Burger", "city": "Marrakech", "category": "burger", "latitude": 31.634847, "longitude": -7.996724}
+{"restaurant_id": "R-159", "name": "Snack Sahara Poulet", "city": "Marrakech", "category": "poulet", "latitude": 31.614681, "longitude": -7.985725}
+{"restaurant_id": "R-160", "name": "Dar Corniche Sushi", "city": "Marrakech", "category": "sushi", "latitude": 31.591566, "longitude": -8.011842}
+{"restaurant_id": "R-161", "name": "Le Petit Marina Pizza", "city": "Marrakech", "category": "pizza", "latitude": 31.674588, "longitude": -7.962084}
+{"restaurant_id": "R-162", "name": "Le Kasbah Tacos", "city": "Marrakech", "category": "tacos", "latitude": 31.60715, "longitude": -7.972141}
+{"restaurant_id": "R-163", "name": "Snack Zellige Healthy", "city": "Marrakech", "category": "healthy", "latitude": 31.6078, "longitude": -8.021047}
+{"restaurant_id": "R-164", "name": "Dar Corniche Tacos", "city": "Marrakech", "category": "tacos", "latitude": 31.615588, "longitude": -8.000873}
+{"restaurant_id": "R-165", "name": "Snack Oasis Poulet", "city": "Marrakech", "category": "poulet", "latitude": 31.606931, "longitude": -7.933671}
+{"restaurant_id": "R-166", "name": "Dar Oasis Burger", "city": "Marrakech", "category": "burger", "latitude": 31.643287, "longitude": -7.955821}
+{"restaurant_id": "R-167", "name": "Bab Atlas Pizza", "city": "Marrakech", "category": "pizza", "latitude": 31.636906, "longitude": -7.98416}
+{"restaurant_id": "R-168", "name": "Dar Oasis Marocain", "city": "Marrakech", "category": "marocain", "latitude": 31.67605, "longitude": -8.005852}
+{"restaurant_id": "R-169", "name": "La Maison du Medina Healthy", "city": "Marrakech", "category": "healthy", "latitude": 31.661712, "longitude": -7.991029}
+{"restaurant_id": "R-170", "name": "Snack Atlas Pizza", "city": "Marrakech", "category": "pizza", "latitude": 31.594673, "longitude": -7.949986}
+{"restaurant_id": "R-171", "name": "Chez Corniche Sushi", "city": "Tanger", "category": "sushi", "latitude": 35.721345, "longitude": -5.807556}
+{"restaurant_id": "R-172", "name": "Snack Zellige Burger", "city": "Tanger", "category": "burger", "latitude": 35.732069, "longitude": -5.831743}
+{"restaurant_id": "R-173", "name": "La Maison du Andalous Marocain", "city": "Tanger", "category": "marocain", "latitude": 35.795517, "longitude": -5.784997}
+{"restaurant_id": "R-174", "name": "Snack Zellige Sushi", "city": "Tanger", "category": "sushi", "latitude": 35.715523, "longitude": -5.787989}
+{"restaurant_id": "R-175", "name": "Bab Corniche Pizza", "city": "Tanger", "category": "pizza", "latitude": 35.772052, "longitude": -5.857535}
+{"restaurant_id": "R-176", "name": "Le Corniche Pizza", "city": "Tanger", "category": "pizza", "latitude": 35.726881, "longitude": -5.876494}
+{"restaurant_id": "R-177", "name": "La Maison du Kasbah Pizza", "city": "Tanger", "category": "pizza", "latitude": 35.778437, "longitude": -5.837009}
+{"restaurant_id": "R-178", "name": "Le Andalous Pizza", "city": "Tanger", "category": "pizza", "latitude": 35.780196, "longitude": -5.813701}
+{"restaurant_id": "R-179", "name": "Chez Corniche Marocain", "city": "Tanger", "category": "marocain", "latitude": 35.801891, "longitude": -5.805217}
+{"restaurant_id": "R-180", "name": "Snack Corniche Poulet", "city": "Tanger", "category": "poulet", "latitude": 35.752014, "longitude": -5.829544}
+{"restaurant_id": "R-181", "name": "Le Andalous Poulet", "city": "Tanger", "category": "poulet", "latitude": 35.792163, "longitude": -5.876859}
+{"restaurant_id": "R-182", "name": "Bab Andalous Tacos", "city": "Tanger", "category": "tacos", "latitude": 35.769004, "longitude": -5.801576}
+{"restaurant_id": "R-183", "name": "La Maison du Medina Sushi", "city": "Tanger", "category": "sushi", "latitude": 35.75637, "longitude": -5.853591}
+{"restaurant_id": "R-184", "name": "Dar Marina Marocain", "city": "Tanger", "category": "marocain", "latitude": 35.763498, "longitude": -5.840224}
+{"restaurant_id": "R-185", "name": "Chez Riad Burger", "city": "Tanger", "category": "burger", "latitude": 35.782953, "longitude": -5.823629}
+{"restaurant_id": "R-186", "name": "Chez Corniche Pizza", "city": "Tanger", "category": "pizza", "latitude": 35.805691, "longitude": -5.800404}
+{"restaurant_id": "R-187", "name": "Snack Atlas Burger", "city": "Tanger", "category": "burger", "latitude": 35.809457, "longitude": -5.816772}
+{"restaurant_id": "R-188", "name": "Snack Atlas Sushi", "city": "Tanger", "category": "sushi", "latitude": 35.785811, "longitude": -5.866481}
+{"restaurant_id": "R-189", "name": "Le Petit Kasbah Burger", "city": "Tanger", "category": "burger", "latitude": 35.801107, "longitude": -5.865851}
+{"restaurant_id": "R-190", "name": "La Maison du Kasbah Burger", "city": "Tanger", "category": "burger", "latitude": 35.806406, "longitude": -5.836999}
+{"restaurant_id": "R-191", "name": "Dar Sahara Marocain", "city": "Tanger", "category": "marocain", "latitude": 35.776513, "longitude": -5.798227}
+{"restaurant_id": "R-192", "name": "La Maison du Kasbah Sushi", "city": "Tanger", "category": "sushi", "latitude": 35.738322, "longitude": -5.789481}
+{"restaurant_id": "R-193", "name": "Bab Marina Healthy", "city": "Tanger", "category": "healthy", "latitude": 35.71317, "longitude": -5.875194}
+{"restaurant_id": "R-194", "name": "Dar Medina Sushi", "city": "Tanger", "category": "sushi", "latitude": 35.806518, "longitude": -5.843582}
+{"restaurant_id": "R-195", "name": "Bab Atlas Burger", "city": "Tanger", "category": "burger", "latitude": 35.775266, "longitude": -5.829741}
+{"restaurant_id": "R-196", "name": "Chez Corniche Marocain", "city": "Tanger", "category": "marocain", "latitude": 35.761344, "longitude": -5.821737}
+{"restaurant_id": "R-197", "name": "Le Petit Kasbah Marocain", "city": "Tanger", "category": "marocain", "latitude": 35.785499, "longitude": -5.863644}
+{"restaurant_id": "R-198", "name": "Le Andalous Burger", "city": "Tanger", "category": "burger", "latitude": 35.753312, "longitude": -5.814175}
+{"restaurant_id": "R-199", "name": "Chez Zellige Pizza", "city": "Tanger", "category": "pizza", "latitude": 35.789431, "longitude": -5.813022}
+{"restaurant_id": "R-200", "name": "Snack Atlas Sushi", "city": "Tanger", "category": "sushi", "latitude": 35.764725, "longitude": -5.874679}
