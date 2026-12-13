@@ -7,6 +7,10 @@
 #
 # Local lab only: ports bound to 127.0.0.1, default credentials.
 
+# Fixed project name: the network is always "fastfood-pipeline_default",
+# whatever the folder name (used by the mc commands in the README).
+name: fastfood-pipeline
+
 x-spark: &spark
   build: ./docker/spark
   image: fastfood-spark:3.5

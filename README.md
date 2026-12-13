@@ -7,6 +7,7 @@ stockage dans un data lake MinIO en couches Bronze / Silver / Gold.
 
 > État : **Jalon 1** (Parties 1–3, batch) et **Jalon 2** (Parties 4–6 : Structured Streaming,
 > pipeline de production avec Delta Lake, GraphFrames et GraphX) terminés.
+> Rapport final : `rapport/rapport_final.pdf`.
 
 ---
 
@@ -136,6 +137,7 @@ Arrêter la stack (les volumes Kafka et MinIO sont conservés) : `docker compose
 | `scripts/run_part5_restart_test.sh` | Partie 5 — scénario arrêt 2 min / redémarrage + `kafka-consumer-groups.sh` |
 | `notebooks/06_graphframes.ipynb` | Partie 6 — graphe GraphFrames : degrés, motifs `find()`, concentrations, export, visualisation |
 | `scripts/part6_graphx.scala` | Partie 6 — GraphX (Scala) : `VertexId`, degrés, `connectedComponents`, `pageRank`, comparaison |
+| `rapport/rapport_final.pdf` | Rapport final (Parties 1 à 6, 9 pages) |
 
 `data/orders_history.jsonl` n'est pas versionné : il se régénère à l'identique (étape 5, graine fixe).
 
